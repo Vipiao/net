@@ -1,0 +1,12 @@
+build/
+bin/
+.claude/
+.cache/
+compile_commands.json
+
+# The Steamworks SDK, downloaded from partner.steamgames.com, not ours to hand out
+/external/steamworks_sdk/
+
+# Working notes
+/notes/
+CLAUDE.md
